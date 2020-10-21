@@ -5,8 +5,10 @@ Install via pip:
 * pyirsdk
 * pyqt5
 * numpy
-* pygame
+* **scipy**
+* **pygame**
 * pyyaml
 * pyinstaller
 * pyserial
 * setuptools
+* **matplotlib**
