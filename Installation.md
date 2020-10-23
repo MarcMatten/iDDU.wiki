@@ -1,5 +1,5 @@
 Prerequisites
-* Python 3.9
+* Python 3.8.3
 
 Install via pip `pip install packageName`:
 * pyirsdk
