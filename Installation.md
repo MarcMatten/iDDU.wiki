@@ -1,5 +1,6 @@
 Prerequisites
 * Python 3.8.3
+* vJoy
 
 Install via pip `pip install packageName`:
 * pyirsdk
@@ -12,3 +13,4 @@ Install via pip `pip install packageName`:
 * setuptools
 * matplotlib
 * pygame
+* pyvjoy
